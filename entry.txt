@@ -1,0 +1,1 @@
+The cache expired at 03:00, the deploy queue reloaded it from a config I deleted in March, and production has been improvising ever since.
